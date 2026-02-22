@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.app-bg {
+  min-height: 100vh;
+  background: #0f0f0f;
+  font-family: 'DM Sans', sans-serif;
+  color: #f5f0e8;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  border-bottom: 1px solid #1e1e1e;
+  background: #0f0f0f;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.app-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-logo { font-size: 1.8rem; }
+
+.app-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #f5f0e8;
+}
+
+.app-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.app-search {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 9px 16px;
+  color: #f5f0e8;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  outline: none;
+  width: 220px;
+  transition: border-color 0.2s;
+}
+
+.app-search:focus { border-color: #e8a87c; }
+.app-search::placeholder { color: #555; }
+
+.btn-new {
+  background: #e8a87c;
+  color: #0f0f0f;
+  border: none;
+  border-radius: 10px;
+  padding: 9px 18px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.btn-new:hover { background: #d4956a; }
+
+.btn-logout {
+  background: transparent;
+  border: 1px solid #333;
+  color: #888;
+  border-radius: 10px;
+  padding: 9px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.btn-logout:hover { border-color: #e74c3c; color: #e74c3c; }
+
+.variant-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  border-bottom: 1px solid #1a1a1a;
+  flex-wrap: wrap;
+}
+
+.variant-label {
+  color: #666;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-right: 4px;
+}
+
+.variant-btn {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  color: #888;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.variant-btn:hover { border-color: #444; color: #ccc; }
+
+.variant-active {
+  background: #1e1408;
+  border-color: #e8a87c;
+  color: #e8a87c !important;
+}
+
+.recipe-count {
+  margin-left: auto;
+  color: #555;
+  font-size: 0.82rem;
+}
+
+.app-main {
+  padding: 28px 32px;
+  min-height: calc(100vh - 120px);
+}
+
+.layout-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.layout-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 720px;
+}
+
+.layout-minimal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 400px;
+}
+
+.layout-detailed {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.app-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 80px 20px;
+  color: #555;
+  text-align: center;
+  width: 100%;
+}
+
+.app-empty span { font-size: 3rem; }
+.app-empty p { font-size: 1rem; }
+
+.app-empty button {
+  background: transparent;
+  border: 1px solid #333;
+  color: #e8a87c;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.app-empty button:hover { border-color: #e8a87c; }
